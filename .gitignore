@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+mne_data/
+*.edf
+*.fif
+*.pkl
+*.joblib
+.env
